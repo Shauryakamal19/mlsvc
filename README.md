@@ -1,6 +1,6 @@
 # mlsvc
 
-![ci](https://github.com/arkadocoding/mlsvc/actions/workflows/ci.yml/badge.svg)
+![ci](https://github.com/Shauryakamal19/mlsvc/actions/workflows/ci.yml/badge.svg)
 
 Production-style ML service. Reproducible training pipeline with quality gates and a typed FastAPI inference server. Containerized and tested in CI.
 
